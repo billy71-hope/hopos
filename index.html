@@ -33,6 +33,7 @@
   <link rel="preload" href="assets/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/main.css">
   <script src="assets/js/copier.js" defer></script>
+  <script src="assets/js/galerie.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://billy71-hope.github.io/hopos/#website","url":"https://billy71-hope.github.io/hopos/","name":"hopOS","inLanguage":"fr"},{"@type":"SoftwareApplication","@id":"https://billy71-hope.github.io/hopos/#software","name":"hopOS","operatingSystem":"Linux (Debian 13)","applicationCategory":"SecurityApplication","softwareVersion":"1.0.0","description":"Système d'exploitation personnel de pentest et de cybersécurité basé sur Debian, créé par Hope Silas Godwin ALLISSOU.","image":"https://billy71-hope.github.io/hopos/assets/img/logo-hopos.png","downloadUrl":"https://billy71-hope.github.io/hopos/#telecharger","author":{"@id":"https://billy71-hope.github.io/hopos/auteur.html#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"Person","@id":"https://billy71-hope.github.io/hopos/auteur.html#person","name":"Hope Silas Godwin ALLISSOU","alternateName":"Hope ALLISSOU","jobTitle":"Étudiant en informatique, créateur de hopOS","nationality":"BJ","url":"https://billy71-hope.github.io/hopos/auteur.html","sameAs":["https://github.com/billy71-hope","https://www.linkedin.com/in/hope-allissou-4bbb37402/"]}]}</script>
 </head>
 <body>
@@ -75,44 +76,50 @@
   <main>
     <section class="l-section" id="bureau" aria-labelledby="titre-bureau">
       <div class="l-container">
-        <h2 id="titre-bureau">Le bureau hopOS</h2>
-        <p class="l-section__intro">Un bureau GNOME clair aux couleurs de hopOS : écran de connexion blanc, dock en bas et toutes les applications d'un appui sur la touche Super. Google Chrome est le navigateur par défaut.</p>
-        <div class="desktop">
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-bureau.webp" srcset="assets/img/captures/hopos-bureau-800.webp 800w, assets/img/captures/hopos-bureau.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="Bureau hopOS 1.0.0 : fond clair à lignes de niveau, lanceur Orbite au centre (les applications hopOS disposées en cercle), barre du haut avec l'horloge, et dock en bas réunissant les applications hopOS, Google Chrome et Wireshark." width="1366" height="768" loading="lazy">
+        <h2 id="titre-bureau" class="reveal">Le bureau hopOS</h2>
+        <p class="l-section__intro reveal reveal--2">Un bureau GNOME clair aux couleurs de hopOS : écran de connexion blanc, dock en bas et toutes les applications d'un appui sur la touche Super. Google Chrome est le navigateur par défaut.</p>
+        <div class="carousel reveal reveal--3" data-carousel>
+          <div class="carousel__track">
+            <div class="carousel__slide" data-active="true">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-bureau.webp" srcset="assets/img/captures/hopos-bureau-800.webp 800w, assets/img/captures/hopos-bureau.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Bureau hopOS 1.0.0 : fond clair à lignes de niveau, lanceur Orbite au centre (les applications hopOS disposées en cercle), barre du haut avec l'horloge, et dock en bas réunissant les applications hopOS, Google Chrome et Wireshark." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>Le bureau et le lanceur Orbite</strong>
+                <span>Un bureau GNOME épuré. Les applications hopOS s'ouvrent depuis le cercle Orbite au centre, et le dock réunit les raccourcis essentiels.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>Le bureau et le lanceur Orbite</strong>
-              <span>Un bureau GNOME épuré. Les applications hopOS s'ouvrent depuis le cercle Orbite au centre, et le dock réunit les raccourcis essentiels.</span>
-            </figcaption>
-          </figure>
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-apps-1.webp" srcset="assets/img/captures/hopos-apps-1-800.webp 800w, assets/img/captures/hopos-apps-1.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="Grille des applications hopOS (touche Super) : Assistant hopOS, Calculatrice, Capture d'écran, Claude Code, Paramètres, Centre de contrôle, Disques, Éditeur de texte, Extensions, Figma, hopOS Arsenal et hopOS Radar." width="1366" height="768" loading="lazy">
+            <div class="carousel__slide">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-apps-1.webp" srcset="assets/img/captures/hopos-apps-1-800.webp 800w, assets/img/captures/hopos-apps-1.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Grille des applications hopOS (touche Super) : Assistant hopOS, Calculatrice, Capture d'écran, Claude Code, Paramètres, Centre de contrôle, Disques, Éditeur de texte, Extensions, Figma, hopOS Arsenal et hopOS Radar." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>Touche Super : toutes les applications</strong>
+                <span>Un appui sur la touche Super ouvre la grille complète des applications, avec une recherche instantanée.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>Touche Super : toutes les applications</strong>
-              <span>Un appui sur la touche Super ouvre la grille complète des applications, avec une recherche instantanée.</span>
-            </figcaption>
-          </figure>
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-apps-2.webp" srcset="assets/img/captures/hopos-apps-2-800.webp 800w, assets/img/captures/hopos-apps-2.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="Grille des applications hopOS, suite : hopOS Sentinelle, hopOS Trafic, Htop, KeePassXC, LibreOffice, Lynis, Moniteur système, OnionShare, OpenSnitch, Penpot, SiriKali et Tor Browser." width="1366" height="768" loading="lazy">
+            <div class="carousel__slide">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-apps-2.webp" srcset="assets/img/captures/hopos-apps-2-800.webp 800w, assets/img/captures/hopos-apps-2.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Grille des applications hopOS, suite : hopOS Sentinelle, hopOS Trafic, Htop, KeePassXC, LibreOffice, Lynis, Moniteur système, OnionShare, OpenSnitch, Penpot, SiriKali et Tor Browser." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>Les outils de sécurité</strong>
+                <span>Gestion de mots de passe, moniteurs réseau, audit, anonymat (Tor, OnionShare) et pare-feu applicatif, prêts à l'emploi.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>Les outils de sécurité</strong>
-              <span>Gestion de mots de passe, moniteurs réseau, audit, anonymat (Tor, OnionShare) et pare-feu applicatif, prêts à l'emploi.</span>
-            </figcaption>
-          </figure>
+          </div>
+          <button class="carousel__nav carousel__nav--prev" type="button" aria-label="Capture précédente">&lsaquo;</button>
+          <button class="carousel__nav carousel__nav--next" type="button" aria-label="Capture suivante">&rsaquo;</button>
+          <div class="carousel__dots" role="tablist" aria-label="Captures d'écran de hopOS"></div>
+          <p class="carousel__hint">Faites glisser, ou utilisez les flèches, pour parcourir les captures.</p>
         </div>
       </div>
     </section>
 
     <section class="l-section" id="installer" aria-labelledby="titre-installer">
       <div class="l-container">
-        <h2 id="titre-installer">Installer hopOS</h2>
-        <p class="l-section__intro">Comptez environ une heure, dont l'essentiel en téléchargement. Les commandes se copient d'un clic.</p>
+        <h2 id="titre-installer" class="reveal">Installer hopOS</h2>
+        <p class="l-section__intro reveal reveal--2">Comptez environ une heure, dont l'essentiel en téléchargement. Les commandes se copient d'un clic.</p>
 
         <ol class="steps">
           <li class="steps__item" id="telecharger">
@@ -181,8 +188,8 @@
 
     <section class="l-section" aria-labelledby="titre-contenu">
       <div class="l-container">
-        <h2 id="titre-contenu">Ce que contient hopOS</h2>
-        <p class="l-section__intro">Les outils de sécurité de Debian, Metasploit, Burp Suite, ZAP et une quarantaine d'outils de référence, plus des applications pensées pour le travail en mission.</p>
+        <h2 id="titre-contenu" class="reveal">Ce que contient hopOS</h2>
+        <p class="l-section__intro reveal reveal--2">Les outils de sécurité de Debian, Metasploit, Burp Suite, ZAP et une quarantaine d'outils de référence, plus des applications pensées pour le travail en mission.</p>
         <div class="showcase">
           <ul class="showcase__features">
             <li>
@@ -208,8 +215,8 @@
 
     <section class="l-section" aria-labelledby="titre-config">
       <div class="l-container">
-        <h2 id="titre-config">Configuration requise</h2>
-        <p class="l-section__intro">hopOS embarque plusieurs centaines d'outils de sécurité : prévoyez de la place.</p>
+        <h2 id="titre-config" class="reveal">Configuration requise</h2>
+        <p class="l-section__intro reveal reveal--2">hopOS embarque plusieurs centaines d'outils de sécurité : prévoyez de la place.</p>
         <dl class="specs">
           <div class="specs__row"><dt>Processeur</dt><dd>64 bits x86 (amd64)</dd></div>
           <div class="specs__row"><dt>Mémoire</dt><dd>4 Go minimum, 8 Go conseillés</dd></div>

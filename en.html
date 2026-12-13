@@ -33,6 +33,7 @@
   <link rel="preload" href="assets/fonts/IBMPlexSans-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/main.css">
   <script src="assets/js/copier.js" defer></script>
+  <script src="assets/js/galerie.js" defer></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://billy71-hope.github.io/hopos/#website","url":"https://billy71-hope.github.io/hopos/","name":"hopOS","inLanguage":"fr"},{"@type":"SoftwareApplication","@id":"https://billy71-hope.github.io/hopos/#software","name":"hopOS","operatingSystem":"Linux (Debian 13)","applicationCategory":"SecurityApplication","softwareVersion":"1.0.0","description":"Système d'exploitation personnel de pentest et de cybersécurité basé sur Debian, créé par Hope Silas Godwin ALLISSOU.","image":"https://billy71-hope.github.io/hopos/assets/img/logo-hopos.png","downloadUrl":"https://billy71-hope.github.io/hopos/#telecharger","author":{"@id":"https://billy71-hope.github.io/hopos/auteur.html#person"},"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"Person","@id":"https://billy71-hope.github.io/hopos/auteur.html#person","name":"Hope Silas Godwin ALLISSOU","alternateName":"Hope ALLISSOU","jobTitle":"Étudiant en informatique, créateur de hopOS","nationality":"BJ","url":"https://billy71-hope.github.io/hopos/auteur.html","sameAs":["https://github.com/billy71-hope","https://www.linkedin.com/in/hope-allissou-4bbb37402/"]}]}</script>
 </head>
 <body>
@@ -75,44 +76,50 @@
   <main>
     <section class="l-section" id="bureau" aria-labelledby="titre-bureau">
       <div class="l-container">
-        <h2 id="titre-bureau">The hopOS desktop</h2>
-        <p class="l-section__intro">A light GNOME desktop in hopOS colors: white login screen, dock at the bottom and every app one Super key away. Google Chrome is the default browser.</p>
-        <div class="desktop">
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-bureau.webp" srcset="assets/img/captures/hopos-bureau-800.webp 800w, assets/img/captures/hopos-bureau.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="hopOS 1.0.0 desktop: light contour-line wallpaper, the Orbite launcher in the center (the hopOS apps arranged in a ring), a top bar with the clock, and a bottom dock with the hopOS apps, Google Chrome and Wireshark." width="1366" height="768" loading="lazy">
+        <h2 id="titre-bureau" class="reveal">The hopOS desktop</h2>
+        <p class="l-section__intro reveal reveal--2">A light GNOME desktop in hopOS colors: white login screen, dock at the bottom and every app one Super key away. Google Chrome is the default browser.</p>
+        <div class="carousel reveal reveal--3" data-carousel>
+          <div class="carousel__track">
+            <div class="carousel__slide" data-active="true">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-bureau.webp" srcset="assets/img/captures/hopos-bureau-800.webp 800w, assets/img/captures/hopos-bureau.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="hopOS 1.0.0 desktop: light contour-line wallpaper, the Orbite launcher in the center (the hopOS apps arranged in a ring), a top bar with the clock, and a bottom dock with the hopOS apps, Google Chrome and Wireshark." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>The desktop and the Orbite launcher</strong>
+                <span>A clean GNOME desktop. hopOS apps open from the Orbite ring in the center, and the dock holds the key shortcuts.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>The desktop and the Orbite launcher</strong>
-              <span>A clean GNOME desktop. hopOS apps open from the Orbite ring in the center, and the dock holds the key shortcuts.</span>
-            </figcaption>
-          </figure>
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-apps-1.webp" srcset="assets/img/captures/hopos-apps-1-800.webp 800w, assets/img/captures/hopos-apps-1.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="hopOS app grid (Super key): hopOS Assistant, Calculator, Screenshot, Claude Code, Settings, Control Center, Disks, Text Editor, Extensions, Figma, hopOS Arsenal and hopOS Radar." width="1366" height="768" loading="lazy">
+            <div class="carousel__slide">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-apps-1.webp" srcset="assets/img/captures/hopos-apps-1-800.webp 800w, assets/img/captures/hopos-apps-1.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="hopOS app grid (Super key): hopOS Assistant, Calculator, Screenshot, Claude Code, Settings, Control Center, Disks, Text Editor, Extensions, Figma, hopOS Arsenal and hopOS Radar." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>Super key: every app</strong>
+                <span>Pressing Super opens the full app grid, with instant search.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>Super key: every app</strong>
-              <span>Pressing Super opens the full app grid, with instant search.</span>
-            </figcaption>
-          </figure>
-          <figure class="desktop__figure">
-            <div class="desktop__frame">
-              <img src="assets/img/captures/hopos-apps-2.webp" srcset="assets/img/captures/hopos-apps-2-800.webp 800w, assets/img/captures/hopos-apps-2.webp 1366w" sizes="(min-width: 72rem) 68rem, 100vw" alt="hopOS app grid, continued: hopOS Sentinel, hopOS Traffic, Htop, KeePassXC, LibreOffice, Lynis, System Monitor, OnionShare, OpenSnitch, Penpot, SiriKali and Tor Browser." width="1366" height="768" loading="lazy">
+            <div class="carousel__slide">
+              <div class="carousel__frame">
+                <img src="assets/img/captures/hopos-apps-2.webp" srcset="assets/img/captures/hopos-apps-2-800.webp 800w, assets/img/captures/hopos-apps-2.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="hopOS app grid, continued: hopOS Sentinel, hopOS Traffic, Htop, KeePassXC, LibreOffice, Lynis, System Monitor, OnionShare, OpenSnitch, Penpot, SiriKali and Tor Browser." width="1366" height="768" loading="lazy">
+              </div>
+              <div class="carousel__caption">
+                <strong>The security tools</strong>
+                <span>Password management, network monitors, auditing, anonymity (Tor, OnionShare) and an application firewall, ready to use.</span>
+              </div>
             </div>
-            <figcaption class="desktop__caption">
-              <strong>The security tools</strong>
-              <span>Password management, network monitors, auditing, anonymity (Tor, OnionShare) and an application firewall, ready to use.</span>
-            </figcaption>
-          </figure>
+          </div>
+          <button class="carousel__nav carousel__nav--prev" type="button" aria-label="Previous screenshot">&lsaquo;</button>
+          <button class="carousel__nav carousel__nav--next" type="button" aria-label="Next screenshot">&rsaquo;</button>
+          <div class="carousel__dots" role="tablist" aria-label="hopOS screenshots"></div>
+          <p class="carousel__hint">Swipe, or use the arrows, to browse the screenshots.</p>
         </div>
       </div>
     </section>
 
     <section class="l-section" id="installer" aria-labelledby="titre-installer">
       <div class="l-container">
-        <h2 id="titre-installer">Install hopOS</h2>
-        <p class="l-section__intro">Allow about an hour, mostly downloading. Commands copy with one click.</p>
+        <h2 id="titre-installer" class="reveal">Install hopOS</h2>
+        <p class="l-section__intro reveal reveal--2">Allow about an hour, mostly downloading. Commands copy with one click.</p>
 
         <ol class="steps">
           <li class="steps__item" id="telecharger">
@@ -181,8 +188,8 @@
 
     <section class="l-section" aria-labelledby="titre-contenu">
       <div class="l-container">
-        <h2 id="titre-contenu">What hopOS includes</h2>
-        <p class="l-section__intro">Debian's security tools, Metasploit, Burp Suite, ZAP and about forty reference tools, plus apps designed for real engagements.</p>
+        <h2 id="titre-contenu" class="reveal">What hopOS includes</h2>
+        <p class="l-section__intro reveal reveal--2">Debian's security tools, Metasploit, Burp Suite, ZAP and about forty reference tools, plus apps designed for real engagements.</p>
         <div class="showcase">
           <ul class="showcase__features">
             <li>
@@ -208,8 +215,8 @@
 
     <section class="l-section" aria-labelledby="titre-config">
       <div class="l-container">
-        <h2 id="titre-config">System requirements</h2>
-        <p class="l-section__intro">hopOS ships hundreds of security tools: plan for disk space.</p>
+        <h2 id="titre-config" class="reveal">System requirements</h2>
+        <p class="l-section__intro reveal reveal--2">hopOS ships hundreds of security tools: plan for disk space.</p>
         <dl class="specs">
           <div class="specs__row"><dt>Processor</dt><dd>64-bit x86 (amd64)</dd></div>
           <div class="specs__row"><dt>Memory</dt><dd>4 GB minimum, 8 GB recommended</dd></div>
