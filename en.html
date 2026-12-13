@@ -128,7 +128,7 @@
               <p>The ISO downloads as a single file.</p>
               <div class="download">
                 <div class="download__file">
-                  <span class="download__name">hopOS-1.0.0-leger-amd64.iso</span>
+                  <span class="download__name">hopOS-1.0.0.iso</span>
                   <span class="download__meta">Single file, about 4 GB</span>
                 </div>
                 <span class="button button--primary" aria-disabled="true">Coming soon</span>
@@ -142,9 +142,9 @@
               <p>This check proves the ISO is complete and unmodified. Compute its checksum with your system's command and compare it with the official one:</p>
               <p class="download__pending">The official checksum will be published here together with the ISO.</p>
               <div class="os-switch">
-                <div class="terminal"><span class="terminal__label">Linux</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="sha256sum hopOS-1.0.0-leger-amd64.iso"><span class="terminal__prompt" aria-hidden="true">$ </span>sha256sum hopOS-1.0.0-leger-amd64.iso</span></code></pre></div>
-                <div class="terminal"><span class="terminal__label">macOS and Windows</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="shasum -a 256 hopOS-1.0.0-leger-amd64.iso"><span class="terminal__prompt" aria-hidden="true">$ </span>shasum -a 256 hopOS-1.0.0-leger-amd64.iso</span>
-<span class="terminal__line" data-cmd="certutil -hashfile hopOS-1.0.0-leger-amd64.iso SHA256"><span class="terminal__prompt" aria-hidden="true">$ </span>certutil -hashfile hopOS-1.0.0-leger-amd64.iso SHA256</span></code></pre></div>
+                <div class="terminal"><span class="terminal__label">Linux</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="sha256sum hopOS-1.0.0.iso"><span class="terminal__prompt" aria-hidden="true">$ </span>sha256sum hopOS-1.0.0.iso</span></code></pre></div>
+                <div class="terminal"><span class="terminal__label">macOS and Windows</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="shasum -a 256 hopOS-1.0.0.iso"><span class="terminal__prompt" aria-hidden="true">$ </span>shasum -a 256 hopOS-1.0.0.iso</span>
+<span class="terminal__line" data-cmd="certutil -hashfile hopOS-1.0.0.iso SHA256"><span class="terminal__prompt" aria-hidden="true">$ </span>certutil -hashfile hopOS-1.0.0.iso SHA256</span></code></pre></div>
               </div>
               <p class="notice notice--danger"><strong>Different checksum?</strong> Do not use the ISO. Delete it and download it again.</p>
             </div>
@@ -157,7 +157,7 @@
               <p>On Windows or macOS, use <a href="https://etcher.balena.io/">balenaEtcher</a>: pick the ISO, the stick, then "Flash". On Linux, first find the stick: the <code>usb</code> line of the right size. Never use the system disk, often <code>sda</code> or <code>nvme0n1</code>.</p>
               <div class="os-switch">
                 <div class="terminal"><span class="terminal__label">Linux: find the stick</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="lsblk -d -o NAME,SIZE,MODEL,TRAN"><span class="terminal__prompt" aria-hidden="true">$ </span>lsblk -d -o NAME,SIZE,MODEL,TRAN</span></code></pre></div>
-                <div class="terminal"><span class="terminal__label">Linux: write the ISO (replace sdX)</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="sudo dd if=hopOS-1.0.0-leger-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync"><span class="terminal__prompt" aria-hidden="true">$ </span>sudo dd if=hopOS-1.0.0-leger-amd64.iso of=/dev/sdX bs=4M status=progress conv=fsync</span></code></pre></div>
+                <div class="terminal"><span class="terminal__label">Linux: write the ISO (replace sdX)</span><pre class="terminal__code"><code><span class="terminal__line" data-cmd="sudo dd if=hopOS-1.0.0.iso of=/dev/sdX bs=4M status=progress conv=fsync"><span class="terminal__prompt" aria-hidden="true">$ </span>sudo dd if=hopOS-1.0.0.iso of=/dev/sdX bs=4M status=progress conv=fsync</span></code></pre></div>
               </div>
             </div>
           </li>
