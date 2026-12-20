@@ -78,40 +78,78 @@
       <div class="l-container">
         <h2 id="titre-bureau" class="reveal">Le bureau hopOS</h2>
         <p class="l-section__intro reveal reveal--2">Un bureau GNOME clair aux couleurs de hopOS : écran de connexion blanc, dock en bas et toutes les applications d'un appui sur la touche Super. Google Chrome est le navigateur par défaut.</p>
-        <div class="carousel reveal reveal--3" data-carousel>
-          <div class="carousel__track">
-            <div class="carousel__slide" data-active="true">
-              <div class="carousel__frame">
-                <img src="assets/img/captures/hopos-bureau.webp" srcset="assets/img/captures/hopos-bureau-800.webp 800w, assets/img/captures/hopos-bureau.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Bureau hopOS 1.0.0 : fond clair à lignes de niveau, lanceur Orbite au centre (les applications hopOS disposées en cercle), barre du haut avec l'horloge, et dock en bas réunissant les applications hopOS, Google Chrome et Wireshark." width="1366" height="768" loading="lazy">
-              </div>
-              <div class="carousel__caption">
-                <strong>Le bureau et le lanceur Orbite</strong>
-                <span>Un bureau GNOME épuré. Les applications hopOS s'ouvrent depuis le cercle Orbite au centre, et le dock réunit les raccourcis essentiels.</span>
-              </div>
-            </div>
-            <div class="carousel__slide">
-              <div class="carousel__frame">
-                <img src="assets/img/captures/hopos-apps-1.webp" srcset="assets/img/captures/hopos-apps-1-800.webp 800w, assets/img/captures/hopos-apps-1.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Grille des applications hopOS (touche Super) : Assistant hopOS, Calculatrice, Capture d'écran, Claude Code, Paramètres, Centre de contrôle, Disques, Éditeur de texte, Extensions, Figma, hopOS Arsenal et hopOS Radar." width="1366" height="768" loading="lazy">
-              </div>
-              <div class="carousel__caption">
-                <strong>Touche Super : toutes les applications</strong>
-                <span>Un appui sur la touche Super ouvre la grille complète des applications, avec une recherche instantanée.</span>
-              </div>
-            </div>
-            <div class="carousel__slide">
-              <div class="carousel__frame">
-                <img src="assets/img/captures/hopos-apps-2.webp" srcset="assets/img/captures/hopos-apps-2-800.webp 800w, assets/img/captures/hopos-apps-2.webp 1366w" sizes="(min-width: 72rem) 50rem, 90vw" alt="Grille des applications hopOS, suite : hopOS Sentinelle, hopOS Trafic, Htop, KeePassXC, LibreOffice, Lynis, Moniteur système, OnionShare, OpenSnitch, Penpot, SiriKali et Tor Browser." width="1366" height="768" loading="lazy">
-              </div>
-              <div class="carousel__caption">
-                <strong>Les outils de sécurité</strong>
-                <span>Gestion de mots de passe, moniteurs réseau, audit, anonymat (Tor, OnionShare) et pare-feu applicatif, prêts à l'emploi.</span>
-              </div>
-            </div>
-          </div>
-          <button class="carousel__nav carousel__nav--prev" type="button" aria-label="Capture précédente">&lsaquo;</button>
-          <button class="carousel__nav carousel__nav--next" type="button" aria-label="Capture suivante">&rsaquo;</button>
-          <div class="carousel__dots" role="tablist" aria-label="Captures d'écran de hopOS"></div>
-          <p class="carousel__hint">Faites glisser, ou utilisez les flèches, pour parcourir les captures.</p>
+        <div class="apps-wave reveal reveal--3">
+          <ul class="apps-wave__row" aria-label="Les applications intégrées à hopOS">
+            <li class="apps-wave__item apps-wave__item--p0">
+              <span class="apps-wave__tile"><img src="assets/img/apps/hopai.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">hopAI</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p1">
+              <span class="apps-wave__tile"><img src="assets/img/apps/missions.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Missions</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p2">
+              <span class="apps-wave__tile"><img src="assets/img/apps/radar.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Radar</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p3">
+              <span class="apps-wave__tile"><img src="assets/img/apps/radar-web.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Radar Web</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p4">
+              <span class="apps-wave__tile"><img src="assets/img/apps/radar-wifi.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Radar Wi-Fi</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p0">
+              <span class="apps-wave__tile"><img src="assets/img/apps/arsenal.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Arsenal</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p1">
+              <span class="apps-wave__tile"><img src="assets/img/apps/bouclier.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Bouclier</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p2">
+              <span class="apps-wave__tile"><img src="assets/img/apps/anonymat.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Anonymat</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p3">
+              <span class="apps-wave__tile"><img src="assets/img/apps/sentinelle.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Sentinelle</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p4">
+              <span class="apps-wave__tile"><img src="assets/img/apps/trafic.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Trafic</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p0">
+              <span class="apps-wave__tile"><img src="assets/img/apps/coffres.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Coffres</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p1">
+              <span class="apps-wave__tile"><img src="assets/img/apps/centre.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Centre de contrôle</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p2">
+              <span class="apps-wave__tile"><img src="assets/img/apps/academie.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Académie</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p3">
+              <span class="apps-wave__tile"><img src="assets/img/apps/salon.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Salon</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p4">
+              <span class="apps-wave__tile"><img src="assets/img/apps/navigateur.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Navigateur</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p0">
+              <span class="apps-wave__tile"><img src="assets/img/apps/raccourcis.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Raccourcis</span>
+            </li>
+            <li class="apps-wave__item apps-wave__item--p1">
+              <span class="apps-wave__tile"><img src="assets/img/apps/panique.png" alt="" width="80" height="80" loading="lazy"></span>
+              <span class="apps-wave__name">Panique</span>
+            </li>
+          </ul>
+          <p class="apps-wave__hint">Dix-sept applications hopOS, intégrées au système — faites glisser pour les parcourir.</p>
         </div>
       </div>
     </section>
